@@ -1,0 +1,42 @@
+.boost {
+	background-color: var(--color-light-purple);
+	padding-top: 96px;
+	padding-bottom: 96px;
+
+	&__container {
+		max-width: 744px;
+		width: 100%;
+		margin-inline: auto;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		row-gap: 20px;
+	}
+
+	&__title {
+		font-family: var(--font-family-base);
+		@include fluid-text(44, 24);
+		font-weight: 700;
+		line-height: 140%;
+		text-align: center;
+		color: var(--color-white);
+	}
+
+	&__description {
+		font-family: var(--font-family-base);
+		@include fluid-text(20, 14);
+		font-weight: 400;
+		line-height: 180%;
+		text-align: center;
+		color: rgba(255, 255, 255, 0.56);
+	}
+
+	&__button {
+		height: 52px;
+		padding-inline: 32px;
+		background-color: var(--color-white);
+		color: var(--color-light-purple);
+		border-radius: 8px;
+		@include fluid-text(16, 14);
+	}
+}

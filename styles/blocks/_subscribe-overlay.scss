@@ -1,0 +1,135 @@
+.subscribe-overlay {
+	padding: 0;
+	border-radius: 24px;
+	border: none;
+	background-color: rgba(0, 0, 0, 1);
+	backdrop-filter: blur(6px);
+	z-index: 1000;
+	box-shadow: 0px 20px 80px 0px rgba(0, 0, 0, 0.2);
+
+	&__logo {
+		margin-bottom: 31px;
+	}
+
+	&__title {
+		font-family: var(--font-family-base);
+		@include fluid-text(40, 24);
+		font-weight: 600;
+		line-height: 120%;
+		color: var(--color-dark-blue);
+		margin-bottom: 13px;
+	}
+
+	&__description {
+		font-family: var(--font-family-base);
+		@include fluid-text(20, 16);
+		font-weight: 600;
+		line-height: 120%;
+		margin-bottom: 39px;
+	}
+
+	&__input {
+		border-radius: 10px;
+		max-width: 318px;
+		width: 100%;
+		padding: 13px 20px;
+		font-size: 20px;
+		border: 1px solid rgba(217, 217, 217, 1);
+		margin-bottom: 31px;
+	}
+
+	&__button {
+		@include reset-button;
+		font-family: var(--font-family-base);
+		@include fluid-text(20, 16);
+		font-weight: 400;
+		line-height: 120%;
+		height: 50px;
+		padding-inline: clamp(50px, 10vw, 108px);
+		background-color: var(--color-dark);
+		cursor: pointer;
+		border-radius: 10px;
+		color: var(--color-white);
+		margin-bottom: 24px;
+
+		@include hover {
+			background-color: rgb(49, 49, 49);
+		}
+	}
+
+	&__close-button {
+		position: absolute;
+		right: 23px;
+		top: 18px;
+		width: clamp(30px, 6vw, 60px);
+		height: clamp(30px, 6vw, 60px);
+		border-radius: 50%;
+		border: none;
+		background-color: rgba(217, 217, 217, 1);
+
+		&::before,
+		&::after {
+			content: '';
+			position: absolute;
+			top: 30%;
+			left: clamp(12px, 3vw, 28px);
+			width: 4px;
+			height: clamp(14px, 3vw, 22px);
+			background-color: var(--color-white);
+		}
+
+		&::before {
+			rotate: 45deg;
+		}
+
+		&::after {
+			rotate: -45deg;
+		}
+	}
+
+	&__policy {
+		font-family: var(--font-family-base);
+		@include fluid-text(15, 13);
+		max-width: 308px;
+		width: 100%;
+		color: rgba(141, 141, 141, 1);
+		line-height: 120%;
+	}
+
+	&__right {
+		flex: 1;
+		object-fit: cover;
+		width: 50%;
+		height: auto;
+	}
+
+	&__body {
+		flex: 1;
+		padding: 40px;
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+	}
+
+	&__form {
+		display: flex;
+		width: 80vw;
+		max-width: 950px;
+		overflow: hidden;
+		background: #fff;
+		position: relative;
+	}
+}
+
+.subscribe-overlay::backdrop {
+	background: rgba(255, 255, 255, 0.4);
+	backdrop-filter: blur(8px);
+	-webkit-backdrop-filter: blur(8px);
+}
+
+@media (max-width: 920px) {
+	.subscribe-overlay__right {
+		display: none;
+	}
+}

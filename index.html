@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0, minimum-scale=1.0"
+		/>
+		<link rel="stylesheet" href="./styles/main.css" />
+		<title>Dlex</title>
+		<script type="module" src="./scripts/main.js"></script>
+	</head>
+	<body>
+		<header class="header">
+			<div class="header__inner container">
+				<a href="/" class="header__logo logo">
+					<img
+						src="./icons/logo.svg"
+						width="88"
+						height="36"
+						alt="Dlex"
+						loading="lazy"
+					/>
+				</a>
+				<nav class="header__menu hidden-mobile">
+					<ul class="header__menu-list">
+						<li class="header__menu-item">
+							<a href="" class="header__menu-link">Product</a>
+						</li>
+						<li class="header__menu-item">
+							<a href="" class="header__menu-link">Features</a>
+						</li>
+						<li class="header__menu-item">
+							<a href="" class="header__menu-link">Marketplace</a>
+						</li>
+						<li class="header__menu-item">
+							<a href="" class="header__menu-link">Company</a>
+						</li>
+					</ul>
+				</nav>
+
+				<div class="hidden-mobile header__buttons">
+					<button
+						type="button"
+						class="header__buttons-sing-in button--transparent"
+					>
+						Sign In
+					</button>
+					<button
+						type="button"
+						class="header__buttons-sing-up button"
+						onclick="subscribeOverlay.showModal()"
+					>
+						Sign Up
+					</button>
+				</div>
+
+				<button
+					type="button"
+					class="visible-mobile button__burger-menu burger-button"
+					onclick="mobileOverlay.showModal()"
+				>
+					<span class="visually-hidden">Open navigation menu</span>
+				</button>
+			</div>
+		</header>
+
+		<main class="main">
+			<section class="perfection section">
+				<div class="perfection__group">
+					<h1 class="perfection__title">
+						Have no fear of perfection,<br />you'll never reach it.
+					</h1>
+					<p class="perfection__description">
+						Create interactive user flow diagrams that tell a story.
+					</p>
+				</div>
+
+				<div class="perfection__video-container">
+					<video
+						class="perfection__video"
+						src="./video/video.mp4"
+						id="video"
+						controls
+						preload="metadata"
+						type="video/mp4"
+						height="418"
+						width="744"
+					></video>
+					<img
+						src="./images/voucher.png"
+						alt="voucher"
+						class="perfection__voucher hidden-icons"
+					/>
+					<img
+						src="./images/successfully.png"
+						alt="successfully"
+						class="perfection__successfully hidden-icons"
+					/>
+				</div>
+
+				<img
+					class="perfection__icon hidden-icons"
+					src="./icons/icon.svg"
+					height="150"
+					width="150"
+					alt="icon"
+				/>
+				<img
+					class="perfection__memoji hidden-icons"
+					height="80"
+					width="80"
+					src="./icons/memoji.svg"
+					alt=""
+				/>
+				<img
+					class="perfection__send hidden-icons"
+					height="150"
+					width="151"
+					src="./icons/send.svg"
+					alt=""
+				/>
+			</section>
+
+			<section class="solve container section">
+				<p class="solve__description">Why dlex</p>
+				<h2 class="solve__title">
+					Creativity is nothing but the<br />way to solve new problems.
+				</h2>
+
+				<div class="solve__slider">
+					<div class="solve__slider-container">
+						<div class="solve__slider-track">
+							<div class="solve__slide active">
+								<article class="solve__card">
+									<img
+										src="./icons/cardsIcons/cardIcon-1.svg"
+										alt=""
+										class="solve__card-img"
+										width="48"
+										height="48"
+									/>
+									<h3 class="solve__card-title">UI Design</h3>
+									<p class="solve__card-description">
+										Amet minim mollit non deserunt ullamco est sit aliqua dolor
+										do amet sint. Velit officia consequat.
+									</p>
+								</article>
+
+								<article class="solve__card">
+									<img
+										src="./icons/cardsIcons/cardIcon-2.svg"
+										alt=""
+										class="solve__card-img"
+										width="48"
+										height="48"
+									/>
+									<h3 class="solve__card-title">UX & Research</h3>
+									<p class="solve__card-description">
+										Amet minim mollit non deserunt ullamco est sit aliqua dolor
+										do amet sint. Velit officia consequat.
+									</p>
+								</article>
+
+								<article class="solve__card">
+									<img
+										src="./icons/cardsIcons/cardIcon-3.svg"
+										alt=""
+										class="solve__card-img"
+										width="48"
+										height="48"
+									/>
+									<h3 class="solve__card-title">Fast delivery</h3>
+									<p class="solve__card-description">
+										Amet minim mollit non deserunt ullamco est sit aliqua dolor
+										do amet sint. Velit officia consequat.
+									</p>
+								</article>
+
+								<article class="solve__card">
+									<img
+										src="./icons/cardsIcons/cardIcon-4.svg"
+										alt=""
+										class="solve__card-img"
+										width="48"
+										height="48"
+									/>
+									<h3 class="solve__card-title">Customer support</h3>
+									<p class="solve__card-description">
+										Amet minim mollit non deserunt ullamco est sit aliqua dolor
+										do amet sint. Velit officia consequat.
+									</p>
+								</article>
+							</div>
+
+							<div class="solve__slide">
+								<article class="solve__card">
+									<img
+										src="./icons/cardsIcons/cardIcon-1.svg"
+										alt=""
+										class="solve__card-img"
+										width="48"
+										height="48"
+									/>
+									<h3 class="solve__card-title">UI Design</h3>
+									<p class="solve__card-description">
+										Amet minim mollit non deserunt ullamco est sit aliqua dolor
+										do amet sint. Velit officia consequat.
+									</p>
+								</article>
+
+								<article class="solve__card">
+									<img
+										src="./icons/cardsIcons/cardIcon-2.svg"
+										alt=""
+										class="solve__card-img"
+										width="48"
+										height="48"
+									/>
+									<h3 class="solve__card-title">UX & Research</h3>
+									<p class="solve__card-description">
+										Amet minim mollit non deserunt ullamco est sit aliqua dolor
+										do amet sint. Velit officia consequat.
+									</p>
+								</article>
+
+								<article class="solve__card">
+									<img
+										src="./icons/cardsIcons/cardIcon-3.svg"
+										alt=""
+										class="solve__card-img"
+										width="48"
+										height="48"
+									/>
+									<h3 class="solve__card-title">Fast delivery</h3>
+									<p class="solve__card-description">
+										Amet minim mollit non deserunt ullamco est sit aliqua dolor
+										do amet sint. Velit officia consequat.
+									</p>
+								</article>
+
+								<article class="solve__card">
+									<img
+										src="./icons/cardsIcons/cardIcon-4.svg"
+										alt=""
+										class="solve__card-img"
+										width="48"
+										height="48"
+									/>
+									<h3 class="solve__card-title">Customer support</h3>
+									<p class="solve__card-description">
+										Amet minim mollit non deserunt ullamco est sit aliqua dolor
+										do amet sint. Velit officia consequat.
+									</p>
+								</article>
+							</div>
+
+							<div class="solve__slide">
+								<article class="solve__card">
+									<img
+										src="./icons/cardsIcons/cardIcon-1.svg"
+										alt=""
+										class="solve__card-img"
+										width="48"
+										height="48"
+									/>
+									<h3 class="solve__card-title">UI Design</h3>
+									<p class="solve__card-description">
+										Amet minim mollit non deserunt ullamco est sit aliqua dolor
+										do amet sint. Velit officia consequat.
+									</p>
+								</article>
+
+								<article class="solve__card">
+									<img
+										src="./icons/cardsIcons/cardIcon-2.svg"
+										alt=""
+										class="solve__card-img"
+										width="48"
+										height="48"
+									/>
+									<h3 class="solve__card-title">UX & Research</h3>
+									<p class="solve__card-description">
+										Amet minim mollit non deserunt ullamco est sit aliqua dolor
+										do amet sint. Velit officia consequat.
+									</p>
+								</article>
+
+								<article class="solve__card">
+									<img
+										src="./icons/cardsIcons/cardIcon-3.svg"
+										alt=""
+										class="solve__card-img"
+										width="48"
+										height="48"
+									/>
+									<h3 class="solve__card-title">Fast delivery</h3>
+									<p class="solve__card-description">
+										Amet minim mollit non deserunt ullamco est sit aliqua dolor
+										do amet sint. Velit officia consequat.
+									</p>
+								</article>
+
+								<article class="solve__card">
+									<img
+										src="./icons/cardsIcons/cardIcon-4.svg"
+										alt=""
+										class="solve__card-img"
+										width="48"
+										height="48"
+									/>
+									<h3 class="solve__card-title">Customer support</h3>
+									<p class="solve__card-description">
+										Amet minim mollit non deserunt ullamco est sit aliqua dolor
+										do amet sint. Velit officia consequat.
+									</p>
+								</article>
+							</div>
+
+							<div class="solve__slide">
+								<article class="solve__card">
+									<img
+										src="./icons/cardsIcons/cardIcon-1.svg"
+										alt=""
+										class="solve__card-img"
+										width="48"
+										height="48"
+									/>
+									<h3 class="solve__card-title">UI Design</h3>
+									<p class="solve__card-description">
+										Amet minim mollit non deserunt ullamco est sit aliqua dolor
+										do amet sint. Velit officia consequat.
+									</p>
+								</article>
+
+								<article class="solve__card">
+									<img
+										src="./icons/cardsIcons/cardIcon-2.svg"
+										alt=""
+										class="solve__card-img"
+										width="48"
+										height="48"
+									/>
+									<h3 class="solve__card-title">UX & Research</h3>
+									<p class="solve__card-description">
+										Amet minim mollit non deserunt ullamco est sit aliqua dolor
+										do amet sint. Velit officia consequat.
+									</p>
+								</article>
+
+								<article class="solve__card">
+									<img
+										src="./icons/cardsIcons/cardIcon-3.svg"
+										alt=""
+										class="solve__card-img"
+										width="48"
+										height="48"
+									/>
+									<h3 class="solve__card-title">Fast delivery</h3>
+									<p class="solve__card-description">
+										Amet minim mollit non deserunt ullamco est sit aliqua dolor
+										do amet sint. Velit officia consequat.
+									</p>
+								</article>
+
+								<article class="solve__card">
+									<img
+										src="./icons/cardsIcons/cardIcon-4.svg"
+										alt=""
+										class="solve__card-img"
+										width="48"
+										height="48"
+									/>
+									<h3 class="solve__card-title">Customer support</h3>
+									<p class="solve__card-description">
+										Amet minim mollit non deserunt ullamco est sit aliqua dolor
+										do amet sint. Velit officia consequat.
+									</p>
+								</article>
+							</div>
+						</div>
+					</div>
+					<div class="solve__slider-nav">
+						<button
+							type="button"
+							class="solve__slider-arrow solve__slider-prev"
+						>
+							<svg
+								width="40"
+								height="40"
+								viewBox="0 0 40 40"
+								fill="none"
+								xmlns="http://www.w3.org/2000/svg"
+							>
+								<rect
+									width="40"
+									height="40"
+									rx="20"
+									transform="matrix(-1 0 0 1 40 0)"
+									fill="#FFF0F5"
+								/>
+								<path
+									d="M14.6666 19.9999L25.3333 19.9999"
+									stroke="#9D097C"
+									stroke-width="1.5"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+								/>
+								<path
+									d="M17.9999 23.3334C17.9999 23.3334 14.6666 20.8785 14.6665 20.0001C14.6665 19.1217 17.9999 16.6667 17.9999 16.6667"
+									stroke="#9D097C"
+									stroke-width="1.5"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+								/>
+							</svg>
+							<span class="visually-hidden">Swipe left</span>
+						</button>
+
+						<div class="solve__slider-dots">
+							<button class="solve__slider-dot active" data-slide="0"></button>
+							<button class="solve__slider-dot" data-slide="1"></button>
+							<button class="solve__slider-dot" data-slide="2"></button>
+							<button class="solve__slider-dot" data-slide="3"></button>
+						</div>
+
+						<button
+							type="button"
+							class="solve__slider-arrow solve__slider-next"
+						>
+							<svg
+								width="40"
+								height="40"
+								viewBox="0 0 40 40"
+								fill="none"
+								xmlns="http://www.w3.org/2000/svg"
+							>
+								<rect width="40" height="40" rx="20" fill="#FFF0F5" />
+								<path
+									d="M25.3334 19.9999L14.6667 19.9999"
+									stroke="#9D097C"
+									stroke-width="1.5"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+								/>
+								<path
+									d="M22.0001 23.3334C22.0001 23.3334 25.3334 20.8785 25.3335 20.0001C25.3335 19.1217 22.0001 16.6667 22.0001 16.6667"
+									stroke="#9D097C"
+									stroke-width="1.5"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+								/>
+							</svg>
+							<span class="visually-hidden">Swipe right</span>
+						</button>
+					</div>
+				</div>
+			</section>
+
+			<section class="revenue section">
+				<div class="container">
+					<p class="revenue__description">Optimize your payments</p>
+					<h2 class="revenue__title">Grow your revenue</h2>
+
+					<div class="revenue__cards">
+						<article class="revenue__card">
+							<h3 class="revenue__card-title">Improve analytics</h3>
+							<p class="revenue__card-description">
+								By leveraging predictive modeling and cross-source data
+								synchronization or anomaly detection algorithms, empowering
+								teams to make data-driven decisions.
+							</p>
+							<img
+								src="./images/revenue-card-1.svg"
+								alt="revenue-card-1"
+								class="revenue__card-img"
+								width="456"
+								height="298"
+								loading="lazy"
+							/>
+							<ul class="revenue__card-list">
+								<li class="revenue__card-item">
+									<img
+										src="./icons/check.svg"
+										alt="check"
+										width="20"
+										height="20"
+									/>
+									<span>Upgrade your customer experience instantly</span>
+								</li>
+								<li class="revenue__card-item">
+									<img
+										src="./icons/check.svg"
+										alt="check"
+										width="20"
+										height="20"
+									/>
+									<span>Retain more, happier customers</span>
+								</li>
+								<li class="revenue__card-item">
+									<img
+										src="./icons/check.svg"
+										alt="check"
+										width="20"
+										height="20"
+									/>
+									<span>Start with done-for-you account setup</span>
+								</li>
+							</ul>
+						</article>
+
+						<article class="revenue__card">
+							<h3 class="revenue__card-title">Improve analytics</h3>
+							<p class="revenue__card-description">
+								By leveraging predictive modeling and cross-source data
+								synchronization or anomaly detection algorithms, empowering
+								teams to make data-driven decisions.
+							</p>
+							<img
+								src="./images/revenue-card-2.svg"
+								alt="revenue-card-2"
+								class="revenue__card-img"
+								width="456"
+								height="298"
+								loading="lazy"
+							/>
+							<ul class="revenue__card-list">
+								<li class="revenue__card-item">
+									<img
+										src="./icons/check.svg"
+										alt="check"
+										width="20"
+										height="20"
+									/>
+									<span> Upgrade your customer experience instantly</span>
+								</li>
+								<li class="revenue__card-item">
+									<img
+										src="./icons/check.svg"
+										alt="check"
+										width="20"
+										height="20"
+									/>
+									<span>Retain more, happier customers</span>
+								</li>
+								<li class="revenue__card-item">
+									<img
+										src="./icons/check.svg"
+										alt="check"
+										width="20"
+										height="20"
+									/>
+									<span> Start with done-for-you account setup</span>
+								</li>
+							</ul>
+							<img
+								src="./images/revenue-group-2.2.svg"
+								alt="revenue-group-2.2"
+								width="297"
+								height="205"
+								class="revenue__card-banner"
+								loading="lazy"
+							/>
+						</article>
+					</div>
+				</div>
+			</section>
+
+			<section class="subscription container">
+				<div class="subscription__group">
+					<h2 class="subscription__title">
+						Everything you need for <span>$99 a month</span>
+					</h2>
+					<p class="subscription__description">
+						Includes every feature we offer plus unlimited projects and
+						unlimited users
+					</p>
+				</div>
+
+				<button
+					type="button"
+					class="subscription__button button"
+					onclick="subscribeOverlay.showModal()"
+				>
+					Get Started Now
+				</button>
+			</section>
+
+			<section class="boost">
+				<div class="boost__container">
+					<h2 class="boost__title">
+						Boost your productivity.<br />Start using workflow today.
+					</h2>
+					<p class="boost__description">
+						Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet
+						sint<br />
+						velit officia consequat duis enim velit mollit.
+					</p>
+					<button
+						class="button boost__button"
+						type="button"
+						onclick="subscribeOverlay.showModal()"
+					>
+						Sign up for free
+					</button>
+				</div>
+			</section>
+		</main>
+
+		<footer class="footer container">
+			<div class="footer__group">
+				<div class="footer__main-column">
+					<img
+						src="./icons/logoLightPurple.svg"
+						alt="Logo"
+						class="footer__logo"
+						width="90"
+						height="36"
+					/>
+					<p class="footer__text">
+						Making the world a better place through<br />
+						constructing elegant hierarchies
+					</p>
+					<ul class="footer__messengers-list">
+						<li class="footer__messengers-item">
+							<a href="" class="footer__messengers-link">
+								<img
+									src="./icons/socialIcons/logo-facebook.svg"
+									alt="facebook link"
+									width="24"
+									height="24"
+								/>
+							</a>
+						</li>
+						<li class="footer__messengers-item">
+							<a href="" class="footer__messengers-link">
+								<img
+									src="./icons/socialIcons/logo-twitter.svg"
+									alt="twitter link"
+									width="24"
+									height="24"
+								/>
+							</a>
+						</li>
+						<li class="footer__messengers-item">
+							<a href="" class="footer__messengers-link"
+								><img
+									src="./icons/socialIcons/logo-instagram.svg"
+									alt="instagram link"
+									width="24"
+									height="24"
+							/></a>
+						</li>
+						<li class="footer__messengers-item">
+							<a href="" class="footer__messengers-link"
+								><img
+									src="/icons/socialIcons/logo-github.svg"
+									alt="github link"
+									width="24"
+									height="24"
+							/></a>
+						</li>
+					</ul>
+				</div>
+
+				<nav class="footer__columns" aria-label="Footer navigation">
+					<div class="footer__column">
+						<h4 class="footer__column-title">Solutions</h4>
+						<ul class="footer__column-list">
+							<li class="footer__column-item">
+								<a href="" class="footer__column-link">Marketing</a>
+							</li>
+							<li class="footer__column-item">
+								<a href="" class="footer__column-link">Analytics</a>
+							</li>
+							<li class="footer__column-item">
+								<a href="" class="footer__column-link">Commerce</a>
+							</li>
+							<li class="footer__column-item">
+								<a href="" class="footer__column-link">Insights</a>
+							</li>
+						</ul>
+					</div>
+
+					<div class="footer__column">
+						<h4 class="footer__column-title">Support</h4>
+						<ul class="footer__column-list">
+							<li class="footer__column-item">
+								<a href="" class="footer__column-link">Pricing</a>
+							</li>
+							<li class="footer__column-item">
+								<a href="" class="footer__column-link">Documentation</a>
+							</li>
+							<li class="footer__column-item">
+								<a href="" class="footer__column-link">Guides</a>
+							</li>
+							<li class="footer__column-item">
+								<a href="" class="footer__column-link">API Status</a>
+							</li>
+						</ul>
+					</div>
+
+					<div class="footer__column">
+						<h4 class="footer__column-title">Company</h4>
+						<ul class="footer__column-list">
+							<li class="footer__column-item">
+								<a href="" class="footer__column-link">About</a>
+							</li>
+							<li class="footer__column-item">
+								<a href="" class="footer__column-link">Blog</a>
+							</li>
+							<li class="footer__column-item">
+								<a href="" class="footer__column-link">Jobs</a>
+							</li>
+							<li class="footer__column-item">
+								<a href="" class="footer__column-link">Press</a>
+							</li>
+							<li class="footer__column-item">
+								<a href="" class="footer__column-link">Partners</a>
+							</li>
+						</ul>
+					</div>
+
+					<div class="footer__column">
+						<h4 class="footer__column-title">Legal</h4>
+						<ul class="footer__column-list">
+							<li class="footer__column-item">
+								<a href="" class="footer__column-link">Claim</a>
+							</li>
+							<li class="footer__column-item">
+								<a href="" class="footer__column-link">Privacy</a>
+							</li>
+							<li class="footer__column-item">
+								<a href="" class="footer__column-link">Terms</a>
+							</li>
+						</ul>
+					</div>
+				</nav>
+			</div>
+			<hr class="footer__divider" />
+			<small class="footer__copyright"
+				>© 2025 Dlex, Inc. All rights reserved</small
+			>
+		</footer>
+
+		<dialog class="mobile-overlay visible-mobile" id="mobileOverlay">
+			<form method="dialog" class="mobile-overlay__close-button-wrapper">
+				<button class="mobile-overlay__close-button cross-button" type="submit">
+					<span class="visually-hidden">Close navigation menu</span>
+				</button>
+			</form>
+			<div class="mobile-overlay__body">
+				<ul class="mobile-overlay__list">
+					<li class="mobile-overlay__item">
+						<a href="#" class="mobile-overlay__link">Product</a>
+					</li>
+					<li class="mobile-overlay__item">
+						<a href="#" class="mobile-overlay__link">Features</a>
+					</li>
+					<li class="mobile-overlay__item">
+						<a href="#" class="mobile-overlay__link">Marketplace</a>
+					</li>
+					<li class="mobile-overlay__item">
+						<a href="#" class="mobile-overlay__link">Company</a>
+					</li>
+				</ul>
+
+				<div class="mobile-overlay__buttons">
+					<button
+						type="button"
+						class="mobile-overlay__buttons-sing-in button--transparent"
+					>
+						Sign In
+					</button>
+					<button
+						onclick="subscribeOverlay.showModal()"
+						type="button"
+						class="mobile-overlay__buttons-sing-up button"
+					>
+						Sign Up
+					</button>
+				</div>
+			</div>
+		</dialog>
+
+		<dialog class="subscribe-overlay" id="subscribeOverlay">
+			<form method="dialog" class="subscribe-overlay__form">
+				<div class="subscribe-overlay__body">
+					<img
+						src="./icons/logo.svg"
+						alt="logo"
+						class="subscribe-overlay__logo"
+						width="88"
+						height="36"
+					/>
+					<h2 class="subscribe-overlay__title">Join the club</h2>
+					<p class="subscribe-overlay__description">
+						Subscribe and Get an Extra<br />25% Off on your first purchase.
+					</p>
+
+					<input
+						type="email"
+						class="subscribe-overlay__input"
+						placeholder="Email address"
+					/>
+					<button type="submit" class="subscribe-overlay__button">
+						Subscribe
+					</button>
+					<p class="subscribe-overlay__policy">
+						By signing up, you agree to Privacy Policy and Terms of Use.
+					</p>
+				</div>
+				<img
+					src="./images/subscribe-overlay.jpg"
+					alt=""
+					class="subscribe-overlay__right"
+				/>
+
+				<button
+					type="submit"
+					class="subscribe-overlay__close-button"
+					onclick="subscribeOverlay.close()"
+				>
+					<span class="visually-hidden">Close subscribe overla</span>
+				</button>
+			</form>
+		</dialog>
+	</body>
+</html>

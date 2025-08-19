@@ -1,0 +1,59 @@
+.header {
+	height: 104px;
+	display: flex;
+	align-items: center;
+
+	@include mobile {
+		height: 70px;
+	}
+
+	&__inner {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		column-gap: 40px;
+		flex: 1 1 auto;
+
+		@include tablet{
+			column-gap: 20px;
+		}
+	}
+
+	&__logo {
+		display: flex;
+		align-items: center;
+	}
+
+	&__menu {
+		margin-right: auto;
+
+		&-list {
+			display: flex;
+			align-items: center;
+			column-gap: 48px;
+		}
+
+		&-link{
+			display: inline-flex;
+			align-items: center;
+			height: 30px;
+		}
+
+		&-item {
+			color: rgba(18, 17, 39, 0.72);
+			font-family: var(--font-family-base);
+			font-size: 14px;
+			font-weight: 500;
+			font-style: normal;
+			line-height: var(--line-height);
+		}
+	}
+
+	&__buttons {
+		display: flex;
+		column-gap: 8px;
+		& button {
+			padding: 8px 24px 8px 24px;
+		}
+	}
+}

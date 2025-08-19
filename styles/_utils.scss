@@ -1,0 +1,73 @@
+.container {
+	max-width: calc(var(--container-width) + var(--container-padding-x) * 2);
+	margin-inline: auto;
+	padding-inline: var(--container-padding-x);
+}
+
+.visually-hidden {
+	position: absolute !important;
+	width: 1px !important;
+	height: 1px !important;
+	margin: -1px !important;
+	border: 0 !important;
+	padding: 0 !important;
+	white-space: nowrap !important;
+	clip-path: inset(100%) !important;
+	clip: rect(0 0 0 0) !important;
+	overflow: hidden !important;
+}
+
+.button {
+	@include reset-button;
+	background-color: var(--color-light-purple);
+	font-family: var(--font-family-base);
+	font-weight: 500;
+	font-style: normal;
+	color: var(--color-white);
+	line-height: var(--line-height);
+	border-radius: 6px;
+	font-size: 14px;
+
+	@include hover{
+		background-color: var(--color-very-light-purple);
+	}
+}
+
+.button--transparent {
+	border: none;
+	background-color: transparent;
+	font-size: 14px;
+	font-family: var(--font-family-base);
+	font-weight: 500;
+	font-style: normal;
+	border-radius: 6px;
+	line-height: var(--line-height);
+
+	@include hover{
+		background-color: rgb(238, 238, 238);
+	}
+}
+
+.hidden-tablet{
+	@include tablet{
+		display: none !important;
+	}
+}
+
+.hidden-mobile {
+	@include mobile {
+		display: none !important;
+	}
+}
+
+.visible-mobile {
+	@include mobile-above {
+		display: none !important;
+	}
+}
+
+.hidden-icons {
+	@include icons-none {
+		display: none !important;
+	}
+}

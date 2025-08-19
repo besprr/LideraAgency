@@ -1,0 +1,5 @@
+@import 'normalize', 'fonts', 'mixins', 'media', 'variables', 'utils', 'globals';
+
+@import 'blocks/burger-button', 'blocks/cross-button', 'blocks/mobile-overlay',
+	'blocks/header', 'blocks/perfection', 'blocks/solve-slider', 'blocks/solve',
+	'blocks/revenue', 'blocks/subscription', 'blocks/boost', 'blocks/footer', 'blocks/subscribe-overlay';
